@@ -1,0 +1,151 @@
+.comparison-wrapper {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.comparison-title {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1.25rem 1.5rem;
+  font-size: 1.1rem;
+  font-weight: 700;
+  border-bottom: 1px solid var(--border);
+}
+
+.comparison-icon {
+  color: var(--primary);
+}
+
+.comparison-table-container {
+  overflow-x: auto;
+}
+
+.comparison-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.comparison-table th {
+  padding: 0.85rem 1.5rem;
+  text-align: left;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--text-muted);
+  background: var(--bg-input);
+  border-bottom: 1px solid var(--border);
+}
+
+.comparison-table td {
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.9rem;
+  vertical-align: middle;
+}
+
+.comparison-table tr:last-child td {
+  border-bottom: none;
+}
+
+.comparison-table tr {
+  transition: background 0.2s ease;
+}
+
+.comparison-table tr:hover {
+  background: var(--gradient-card);
+}
+
+.best-deal-row {
+  background: rgba(16, 185, 129, 0.04) !important;
+}
+
+.best-deal-row:hover {
+  background: rgba(16, 185, 129, 0.08) !important;
+}
+
+.store-cell {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.store-name {
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.best-badge {
+  padding: 2px 8px;
+  background: var(--gradient-best);
+  color: #fff;
+  border-radius: 6px;
+  font-size: 0.65rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+.price-best {
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: var(--success);
+}
+
+.price-normal {
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.rating-cell {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--warning);
+  font-weight: 600;
+}
+
+.rating-cell .star {
+  fill: var(--warning);
+}
+
+.buy-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  background: var(--bg-input);
+  color: var(--text-primary);
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.buy-btn:hover {
+  background: var(--primary);
+  color: #fff;
+  transform: translateY(-1px);
+}
+
+.buy-btn-best {
+  background: var(--gradient-best);
+  color: #fff;
+}
+
+.buy-btn-best:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+@media (max-width: 600px) {
+  .comparison-table th,
+  .comparison-table td {
+    padding: 0.7rem 1rem;
+  }
+}
